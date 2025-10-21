@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000099" />
+    <meta name="description" content="IndiGo Crew Portal - Professional flight operations dashboard for crew management, reporting, and compliance tracking" />
+    <meta name="author" content="IndiGo Airlines - FlightOps Systems" />
+    <meta name="keywords" content="IndiGo, crew portal, flight operations, crew management, aviation, airline operations" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="6E-IFS-365" />
+    <meta property="og:description" content="Professional flight operations dashboard for crew management, reporting, and compliance tracking" />
+    <meta property="og:site_name" content="6E-IFS-365" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="6E-IFS-365" />
+    <meta name="twitter:description" content="Professional flight operations dashboard for crew management, reporting, and compliance tracking" />
+
+    <!-- Preconnect to external resources for better performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/favicon.ico">
+
+    <!-- App Title -->
+    <title>6E-IFS-365</title>
+
+    <!-- API Configuration - Critical for DocumentsAdminPage and other components -->
+    <script>
+      // Global API endpoint configurations
+      window.FLIGHT_REPORT_API_URL = "https://6e-ifs-flight-report-dev.goindigo.in/";
+      window.IFS_365_API_URL = "https://6e-ifs-365-dev.goindigo.in";
+      window.IFS_365_GROOMING_URL = "https://6e-ifs-grooming-be-dev.goindigo.in";
+      
+      // Additional configuration for enhanced functionality
+      window.APP_CONFIG = {
+        version: "1.0.0",
+        environment: "development",
+        brandColor: "#000099",
+        appName: "IFS-365 Portal"
+      };
+    </script>
+
+    <!-- Prevent FOUC (Flash of Unstyled Content) -->
+    <style>
+      #root {
+        min-height: 100vh;
+        background-color: #f9fafb;
+      }
+      
+      /* Loading state styling */
+      .app-loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #000099, #0066cc);
+        color: white;
+        font-family:  'BauahuasStd-Medium';
+      }
+      
+      .app-loading .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-top: 4px solid white;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-right: 16px;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      <div style="
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+        min-height: 100vh; 
+        background: #000099; 
+        color: white; 
+        font-family: 'BauhausStd-Medium'; 
+        text-align: center; 
+        padding: 20px;
+      ">
+        <div>
+          <h1> JavaScript Required</h1>
+          <p>You need to enable JavaScript to run the IndiGo Crew Portal.</p>
+          <p>Please enable JavaScript in your browser settings and refresh the page.</p>
+        </div>
+      </div>
+    </noscript>
+    
+    <!-- Main application root -->
+    <div id="root">
+      <!-- Initial loading state -->
+      <div class="app-loading">
+        <div class="spinner"></div>
+        <div>
+          <h2 style="margin: 0; font-weight: 600;">IFS-365 Portal</h2>
+          <p style="margin: 8px 0 0 0; opacity: 0.8; font-size: 14px;">Loading application...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Performance monitoring (optional) -->
+    <script>
+      // Basic performance monitoring
+      window.addEventListener('load', function() {
+        if ('performance' in window) {
+          const loadTime = performance.now();
+          console.log(` IndiGo Crew Portal loaded in ${Math.round(loadTime)}ms`);
+        }
+      });
+      
+      // Error tracking for production debugging
+      window.addEventListener('error', function(e) {
+        console.error('Application Error:', e.error);
+        // You can send this to your error tracking service
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+[
+  {
+    "base": "DEL",
+    "terminals": [
+      "1",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "base": "AMD",
+    "terminals": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "base": "BOM",
+    "terminals": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "base": "CCU",
+    "terminals": []
+  },
+  {
+    "base": "MAA",
+    "terminals": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "base": "HYD",
+    "terminals": []
+  },
+  {
+    "base": "LKO",
+    "terminals": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "base": "PNQ",
+    "terminals": [
+      "1"
+    ]
+  },
+  {
+    "base": "COK",
+    "terminals": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "base": "IXC",
+    "terminals": [
+      "1"
+    ]
+  },
+  {
+    "base": "IDR",
+    "terminals": [
+      "1"
+    ]
+  },
+  {
+    "base": "JAI",
+    "terminals": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "base": "BLR",
+    "terminals": [
+      "1",
+      "2"
+    ]
+  }
+]
